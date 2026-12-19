@@ -6,7 +6,8 @@
     "build": "bun build --minify --target bun src/index.ts --outfile dist/index.js",
     "start": "bun dist/index.js",
     "docker:up": "docker compose up -d --build",
-    "fonts": "bun scripts/subset-fonts.ts"
+    "fonts": "bun scripts/subset-fonts.ts",
+    "banner": "bun scripts/banner.ts && bun run fonts"
   },
   "dependencies": {
     "hono": "^5.0.3",
